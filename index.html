@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G & O PARFUMS</title>
+    <!-- Importación de tipografía elegante estilo Italiano (Bodoni Moda) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Barra de Utilidades Superior -->
+    <div class="utility-bar">
+        <div class="luxury-brands">
+            <a href="#"><img src="Chanel.png" alt="Chanel" class="brand-logo"></a>
+            <a href="#"><img src="Dr1.png" alt="Dior" class="brand-logo"></a>
+            <a href="#"><img src="Tuff.png" alt="Tom Ford" class="brand-logo"></a>
+            <a href="#"><img src="Cre.webp" alt="Creed" class="brand-logo"></a>
+            <a href="#"><img src="Verr.png" alt="Versace" class="brand-logo"></a>
+        </div>
+        <div class="utility-links">
+            <a href="#">Ayuda</a> | 
+            <a href="#">Únete</a> | 
+            <a href="#">Iniciar sesión</a>
+        </div>
+    </div>
+
+    <!-- Navegación Principal -->
+    <header class="main-header">
+        <div class="logo-container">
+            <img src="Logo.png" alt="G & O PARFUMS Logo" class="logo">
+        </div>
+        <nav class="nav-menu">
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Logros</a>
+            <a href="#">Personal</a>
+        </nav>
+        <div class="header-actions">
+            <div class="search-box">
+                <input type="text" placeholder="Buscar">
+            </div>
+        </div>
+    </header>
+
+    <!-- Sub-barra de Promoción -->
+    <div class="promo-bar">
+        <p>Envío gratis en compras mayores a $100. *Aplican términos y condiciones.</p>
+    </div>
+
+<!-- SECCIÓN 1: Banner Principal (Slider de Videos) -->
+<main class="hero-section">
+    <div class="video-container">
+        <video id="hero-video" autoplay muted playsinline>
+            <source src="Video1.mp4" type="video/mp4">
+            <source src="Video2.mp4" type="video/mp4">
+            <source src="Video3.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+    <div class="hero-content"></div>
+    <div class="perfume-phrase">
+        <p>"La elegancia no se nota, se recuerda.<br>Encuentra tu esencia."</p>
+    </div>
+</main>
+    <!-- SECCIÓN 2: Próximo Lanzamiento -->
+    <section class="launch-section">
+        <div class="launch-header">
+            <span class="launch-subtitle">Dior Special Collection</span>
+            <h2 class="launch-title">LLEVA TU MAGNETISMO AL SIGUIENTE NIVEL</h2>
+            <p class="launch-date">Lanzamiento: 25 / 07</p>
+            <button class="notify-btn">Notificarme</button>
+        </div>
+
+        <h3 class="section-category-title">DIOR ESSENTIALS</h3>
+        
+        <div class="products-grid">
+            <!-- Producto Lanzamiento Izquierda -->
+            <div class="product-card card-left" 
+                 data-brand="Dior Sauvage" 
+                 data-title="THE NEW RAW INTENSITY" 
+                 data-desc="Familia Olfativa: Aromática Fougère | Notas de Salida: Bergamota de Reggio Calabria | Notas de Corazón: Pimienta de Sichuan, Lavanda y Vetiver | Notas de Fondo: Madera de Ámbar y Absoluto de Vainilla de Papúa Nueva Guinea | Concentración: Eau de Parfum | Presentación: 100 ml"
+                 data-price="$145.00"
+                 data-img="Producto1.jpg">
+                <div class="png-wrapper">
+                    <video src="Sau.mp4" autoplay muted loop playsinline class="product-png"></video>
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">Dior Sauvage</span>
+                    <h4>THE NEW RAW INTENSITY</h4>
+                </div>
+            </div>
+
+            <!-- Producto Lanzamiento Derecha -->
+            <div class="product-card card-right" 
+                 data-brand="Miss Dior" 
+                 data-title="A NEW COUTURE FRAGRANCE" 
+                 data-desc="Familia Olfativa: Ámbar Floral | Notas de Salida: Lirio de los Valles, Peonía e Iris | Notas de Corazón: Rosa Centifolia, Melocotón y Albaricoque | Notas de Fondo: Vainilla, Almizcle, Tonka y Benzojuí | Concentración: Eau de Parfum | Presentación: 100 ml"
+                 data-price="$135.00"
+                 data-img="Producto2.jpg">
+                <div class="png-wrapper">
+                    <video src="Miss.mp4" autoplay muted loop playsinline class="product-png"></video>
+                </div>
+                <div class="product-info">
+                    <span class="product-brand">Miss Dior</span>
+                    <h4>A NEW COUTURE FRAGRANCE</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: Perfumes Populares con Videos (Estilo Nike) -->
+    <section class="popular-section">
+        <div class="popular-header">
+            <h2 class="popular-title">POPULAR RIGHT NOW</h2>
+            <div class="carousel-controls">
+                <a href="#" class="view-all-btn">Ver todo</a>
+                <button class="control-btn prev-btn">&#10094;</button>
+                <button class="control-btn next-btn">&#10095;</button>
+            </div>
+        </div>
+
+        <div class="popular-carousel-wrapper">
+            <div class="popular-carousel">
+                
+                <!-- Producto Popular 1 -->
+                <div class="popular-card" 
+                     data-brand="Chanel" 
+                     data-title="BLEU DE CHANEL" 
+                     data-desc="Familia Olfativa: Amaderada Aromática | Notas de Salida: Pomelo, Limón, Menta y Pimienta Rosa | Notas de Corazón: Jengibre, Nuez Moscada y Jazmín | Notas de Fondo: Incienso, Vetiver, Cedro, Sándalo y Patchouli | Concentración: Parfum | Presentación: 100 ml"
+                     data-price="$160.00"
+                     data-img="pin.webp">
+                    <div class="popular-img-wrapper">
+                        <div class="video-glow-effect"></div>
+                        <video src="Bleu.mp4" autoplay muted loop playsinline class="popular-video"></video>
+                    </div>
+                    <div class="popular-info">
+                        <h4>Bleu de Chanel</h4>
+                        <p class="popular-category">Elegancia atemporal masculina</p>
+                        <span class="popular-price">$160.00</span>
+                    </div>
+                </div>
+
+                <!-- Producto Popular 2 -->
+                <div class="popular-card" 
+                     data-brand="Tom Ford" 
+                     data-title="LOST CHERRY" 
+                     data-desc="Familia Olfativa: Ámbar Floral | Notas de Salida: Almendra Amarga, Licor y Cereza Negra | Notas de Corazón: Cereza Guinda, Ciruela, Rosa Turca y Jazmín Sambac | Notas de Fondo: Hababa Tonka, Vainilla, Canela, Benzojuí, Sándalo y Clavo | Concentración: Eau de Parfum | Presentación: 50 ml"
+                     data-price="$395.00"
+                     data-img="toma.webp">
+                    <div class="popular-img-wrapper">
+                        <div class="video-glow-effect"></div>
+                        <video src="Lost.mp4" autoplay muted loop playsinline class="popular-video"></video>
+                    </div>
+                    <div class="popular-info">
+                        <h4>Lost Cherry</h4>
+                        <p class="popular-category">Fragancia Unisex Premium</p>
+                        <span class="popular-price">$395.00</span>
+                    </div>
+                </div>
+
+                <!-- Producto Popular 3 -->
+                <div class="popular-card" 
+                     data-brand="Creed" 
+                     data-title="AVENTUS" 
+                     data-desc="Familia Olfativa: Chipre Frutal | Notas de Salida: Piña, Bergamota, Grosellas Negras y Manzana | Notas de Corazón: Abedul, Pachulí, Jazmín de Marruecos y Rosa | Notas de Fondo: Almizcle, Musgo de Roble, Ámbar Gris y Vainilla | Concentración: Eau de Parfum | Presentación: 100 ml"
+                     data-price="$475.00"
+                     data-img="crr.webp">
+                    <div class="popular-img-wrapper">
+                        <div class="video-glow-effect"></div>
+                        <video src="Creed.mp4" autoplay muted loop playsinline class="popular-video"></video>
+                    </div>
+                    <div class="popular-info">
+                        <h4>Creed Aventus</h4>
+                        <p class="popular-category">Éxito y poder masculino</p>
+                        <span class="popular-price">$475.00</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: Shop by Gender -->
+    <section class="gender-section">
+        <div class="gender-header">
+            <h2 class="gender-title">SHOP BY GENDER</h2>
+        </div>
+        
+        <div class="gender-grid">
+            <div class="gender-card" data-category="mens">
+                <div class="gender-img-wrapper">
+                    <img src="Model3.jpg" alt="Mens" class="gender-img">
+                    <div class="gender-overlay"></div>
+                </div>
+                <div class="gender-info">
+                    <h3>MENS</h3>
+                </div>
+            </div>
+
+            <div class="gender-card" data-category="womens">
+                <div class="gender-img-wrapper">
+                    <img src="Model22.webp" alt="Womens" class="gender-img">
+                    <div class="gender-overlay"></div>
+                </div>
+                <div class="gender-info">
+                    <h3>WOMENS</h3>
+                </div>
+            </div>
+
+            <div class="gender-card" data-category="kids">
+                <div class="gender-img-wrapper">
+                    <img src="bebe.png" alt="Kids" class="gender-img">
+                    <div class="gender-overlay"></div>
+                </div>
+                <div class="gender-info">
+                    <h3>KIDS</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenedor del Modal Flotante -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img-container">
+                    <img id="modal-img" src="" alt="Producto">
+                </div>
+                <div class="modal-text">
+                    <span id="modal-brand" class="product-brand"></span>
+                    <h3 id="modal-title"></h3>
+                    <div id="modal-desc"></div>
+                    <div class="modal-footer-row">
+                        <span id="modal-price" class="modal-price"></span>
+                        <button class="buy-btn">Añadir a la bolsa</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vinculación del Script -->
+    <script src="scripts.js"></script>
+</body>
+</html>
